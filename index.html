@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio – Idris Bozor, étudiant BTS SIO SLAM</title>
+    <meta name="description" content="Portfolio d'Idris Bozor, étudiant en BTS SIO option SLAM : parcours, compétences et réalisations professionnelles.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="topbar">
+        <button id="menu-btn" aria-expanded="false" aria-controls="sidebar">☰ Menu</button>
+        <button class="theme-toggle" aria-label="Activer le mode sombre">🌙</button>
+    </div>
+    <div id="overlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+        <img class="avatar" src="photo.jpg" alt="Photo d'Idris Bozor" width="72" height="72">
+        <p class="who">Idris BOZOR</p>
+        <p class="what">Étudiant en BTS SIO<br>Option SLAM</p>
+        <nav aria-label="Navigation principale">
+            <a href="#accueil"><i class="fa-solid fa-house"></i>Accueil</a>
+            <a href="#apropos"><i class="fa-solid fa-user"></i>À propos</a>
+            <a href="#parcours"><i class="fa-solid fa-graduation-cap"></i>Parcours</a>
+            <a href="#competences"><i class="fa-solid fa-code"></i>Compétences</a>
+            <a href="#certifications"><i class="fa-solid fa-certificate"></i>Certifications</a>
+            <a href="#projets"><i class="fa-solid fa-folder-open"></i>Projets</a>
+            <a class="sub" href="#projets-scolaires">Projets scolaires</a>
+            <a class="sub" href="#projets-pro">Projets professionnels</a>
+            <a href="#contact"><i class="fa-solid fa-envelope"></i>Contact</a>
+        </nav>
+        <button class="theme-toggle" aria-label="Activer le mode sombre">🌙</button>
+    </aside>
+
+    <main>
+
+        <!-- ACCUEIL -->
+        <section class="section" id="accueil">
+            <div class="inner hero">
+                <div>
+                    <p class="kicker">Portfolio</p>
+                    <p class="name">Idris BOZOR</p>
+                    <h1>Étudiant en informatique<br>Développement d’applications</h1>
+                    <p class="formation">1re année BTS SIO • Option SLAM</p>
+                    <div class="btns">
+                        <a class="btn" href="#projets">Voir les projets</a>
+                        <a class="btn" href="cv-idris-bozor.pdf" target="_blank" rel="noopener">Voir mon CV</a>
+                        <a class="btn" href="cv-idris-bozor.pdf" download>Télécharger mon CV</a>
+                        <a class="btn" href="#contact">Me contacter</a>
+                    </div>
+                </div>
+                <img class="avatar photo" src="photo.jpg" alt="Portrait d’Idris Bozor" width="230" height="230">
+            </div>
+        </section>
+
+        <!-- PROFIL -->
+        <section class="section" id="apropos">
+            <div class="inner">
+                <p class="kicker">À propos de moi</p>
+                <h2>Profil</h2>
+                <div class="profil">
+                    <div>
+                        <p>Titulaire d’un <strong>BTS Gestion de la PME</strong>, je me réoriente vers le <strong>développement web et applicatif</strong> en intégrant le <strong>BTS SIO</strong> (Services Informatiques aux Organisations) <strong>option SLAM</strong> (Solutions Logicielles et Applications Métiers) au CNED.</p>
+                        <p>Mon stage d’assistant informatique m’a permis de m’initier à la programmation avec <strong>Python</strong> et a confirmé mon choix d’orientation. Je souhaite apprendre au contact d’une équipe expérimentée et progresser sur des projets concrets.</p>
+                        <ul class="chips" aria-label="Centres d’intérêt">
+                            <li>Jeux vidéo</li><li>Montage PC</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Recherche de stage</h3>
+                        <p>Je suis actuellement à la recherche d’un stage de <strong>4 à 5 semaines</strong> dans le domaine du développement d’applications (option SLAM), à réaliser entre <strong>mai et août 2027</strong>.</p>
+                    </div>
+                </div>
+                <div class="stats">
+                    <div class="card stat"><i class="fa-solid fa-briefcase"></i><b>3</b><span>Expériences professionnelles</span></div>
+                    <div class="card stat"><i class="fa-solid fa-diagram-project"></i><b>4</b><span>Projets à venir</span></div>
+                    <div class="card stat"><i class="fa-solid fa-code"></i><b>8</b><span>Langages et technologies</span></div>
+                    <div class="card stat"><i class="fa-solid fa-user-graduate"></i><b>3</b><span>Formations suivies</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PARCOURS -->
+        <section class="section" id="parcours">
+            <div class="inner">
+                <p class="kicker">Formation &amp; expériences</p>
+                <h2>Parcours</h2>
+                <div class="timeline">
+                    <article class="t-item"><div class="card t-card">
+                        <span class="when">Sept. 2026 – aujourd’hui</span>
+                        <h3>1re année BTS SIO – Option SLAM</h3>
+                        <p class="lieu">CNED de Poitiers</p>
+                        <p>Formation aux métiers du développement d’applications, des bases de données, de la conception logicielle et de la cybersécurité applicative.</p>
+                        <button class="btn" data-modal="modal-sio">En savoir plus</button>
+                    </div></article>
+
+                    <article class="t-item"><div class="card t-card">
+                        <span class="when">Nov. 2024 – en poste</span>
+                        <h3>Préparateur de commandes (CDI étudiant)</h3>
+                        <p class="lieu">Logistique</p>
+                        <p>Une expérience qui développe des <strong>soft skills</strong> utiles en informatique : la <strong>rigueur</strong> (zéro erreur de préparation), l’<strong>endurance</strong> et le respect des consignes de sécurité, l’<strong>autonomie</strong> face à des objectifs de cadence, et la <strong>fiabilité</strong> au sein d’une équipe. Elle me permet aussi de financer mes études.</p>
+                    </div></article>
+
+                    <article class="t-item"><div class="card t-card">
+                        <span class="when">2025 – obtenu</span>
+                        <h3>BTS Gestion de la PME</h3>
+                        <p class="lieu">Lycée Marcel Pagnol – Athis-Mons (91) • 2022-2025</p>
+                    </div></article>
+
+                    <article class="t-item"><div class="card t-card">
+                        <span class="when">Janv. – mars 2024</span>
+                        <h3>Vendeur (stage)</h3>
+                        <p>Une expérience qui m’a appris le <strong>sens du contact</strong>, l’<strong>écoute</strong> du besoin client, l’<strong>adaptabilité</strong> et le <strong>sens des responsabilités</strong>. Des qualités précieuses pour comprendre les attentes d’un futur utilisateur.</p>
+                    </div></article>
+
+                    <article class="t-item"><div class="card t-card">
+                        <span class="when">Mai – juin 2023</span>
+                        <h3>Assistant informatique (stage)</h3>
+                        <p>Mon premier contact avec le monde de l’informatique en entreprise. J’y ai développé ma <strong>curiosité</strong>, ma <strong>capacité à apprendre seul</strong>, mon <strong>autonomie</strong> et ma <strong>communication</strong> en milieu professionnel. Il a confirmé mon projet de devenir développeur.</p>
+                    </div></article>
+
+                    <article class="t-item"><div class="card t-card">
+                        <span class="when">2021 – obtenu</span>
+                        <h3>Baccalauréat professionnel Gestion-Administration</h3>
+                        <p class="lieu">Lycée Gustave Eiffel – Ermont (95)</p>
+                    </div></article>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPÉTENCES -->
+        <section class="section" id="competences">
+            <div class="inner">
+                <p class="kicker">En cours d’acquisition</p>
+                <h2>Compétences</h2>
+
+                <div class="cols">
+                    <div>
+                        <h3 class="cat">Développement web &amp; applications</h3>
+                        <div class="tiles">
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="" loading="lazy"><span>C#</span></div>
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" loading="lazy"><span>Python</span></div>
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="" loading="lazy"><span>Java</span></div>
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-original.svg" alt="" loading="lazy"><span>PHP</span></div>
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="" loading="lazy"><span>HTML</span></div>
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="" loading="lazy"><span>CSS</span></div>
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" loading="lazy"><span>JavaScript</span></div>
+                            <div class="tile"><i class="fa-solid fa-database" aria-hidden="true"></i><span>SQL</span></div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="cat">Outils &amp; environnements</h3>
+                        <div class="tiles">
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="" loading="lazy"><span>Git &amp; GitHub</span></div>
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="" loading="lazy"><span>VS Code</span></div>
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/visualstudio/visualstudio-plain.svg" alt="" loading="lazy"><span>Visual Studio</span></div>
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/netbeans/netbeans-original.svg" alt="" loading="lazy"><span>NetBeans</span></div>
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/eclipse/eclipse-original.svg" alt="" loading="lazy"><span>Eclipse</span></div>
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pycharm/pycharm-original.svg" alt="" loading="lazy"><span>PyCharm</span></div>
+                            <div class="tile"><i class="fa-solid fa-server" aria-hidden="true"></i><span>WampServer</span></div>
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/virtualbox/virtualbox-original.svg" alt="" loading="lazy"><span>VirtualBox</span></div>
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/wordpress/wordpress-plain.svg" alt="" loading="lazy"><span>WordPress</span></div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="cat">Bases de données</h3>
+                        <div class="tiles">
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="" loading="lazy"><span>MySQL</span></div>
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="" loading="lazy"><span>PostgreSQL</span></div>
+                            <div class="tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" alt="" loading="lazy"><span>MongoDB</span></div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="cat">Méthodes de conception</h3>
+                        <div class="tiles">
+                            <div class="tile"><i class="fa-solid fa-table-list" aria-hidden="true"></i><span>Merise</span></div>
+                            <div class="tile"><i class="fa-solid fa-sitemap" aria-hidden="true"></i><span>UML</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS -->
+        <section class="section" id="certifications">
+            <div class="inner">
+                <p class="kicker">Formation complémentaire</p>
+                <h2>Certifications</h2>
+                <div class="card cert">
+                    <div class="ico"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                    <div>
+                        <h3>CACES 1B – Chariot élévateur</h3>
+                        <p>Certificat d’aptitude à la conduite en sécurité (catégorie 1B).</p>
+                    </div>
+                    <span class="badge">Obtenu</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJETS -->
+        <section class="section" id="projets">
+            <div class="inner">
+                <p class="kicker">Réalisations</p>
+                <h2>Projets</h2>
+
+                <h3 class="cat" id="projets-scolaires" style="margin-top:0">Projets scolaires</h3>
+                <div class="cards">
+                    <article class="card projet">
+                        <div class="thumb dashed"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div class="body">
+                            <span class="pdate">2027 • à venir</span>
+                            <h4>Premier projet de BTS SIO</h4>
+                            <p>Projet réalisé en cours de formation. Description, technologies et compétences à compléter.</p>
+                            <ul class="chips"><li>À définir</li></ul>
+                            <div class="liens"><a href="https://github.com/B-Idris" target="_blank" rel="noopener">Projet sur GitHub</a></div>
+                        </div>
+                    </article>
+                    <article class="card projet">
+                        <div class="thumb dashed"><i class="fa-solid fa-code-branch"></i></div>
+                        <div class="body">
+                            <span class="pdate">2027 • à venir</span>
+                            <h4>Second projet de BTS SIO</h4>
+                            <p>Deuxième réalisation de la formation. Description, technologies et compétences à compléter.</p>
+                            <ul class="chips"><li>À définir</li></ul>
+                            <div class="liens"><a href="https://github.com/B-Idris" target="_blank" rel="noopener">Projet sur GitHub</a></div>
+                        </div>
+                    </article>
+                </div>
+
+                <h3 class="cat" id="projets-pro">Projets professionnels</h3>
+                <div class="cards">
+                    <article class="card projet">
+                        <div class="thumb dashed"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="body">
+                            <span class="pdate">2027 • à venir</span>
+                            <h4>Atelier professionnel</h4>
+                            <p>Réalisation menée en atelier professionnel, en lien avec une situation d’entreprise.</p>
+                            <ul class="chips"><li>À définir</li></ul>
+                            <div class="liens">
+                                <a href="https://github.com/B-Idris" target="_blank" rel="noopener">Projet sur GitHub</a>
+                                <a href="atelier-professionnel.html">Plus d’informations</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card projet">
+                        <div class="thumb dashed"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="body">
+                            <span class="pdate">2027 • à venir</span>
+                            <h4>Projet de stage</h4>
+                            <p>Projet qui sera réalisé durant le stage de première année de BTS SIO.</p>
+                            <ul class="chips"><li>À définir</li></ul>
+                            <div class="liens">
+                                <a href="https://github.com/B-Idris" target="_blank" rel="noopener">Projet sur GitHub</a>
+                                <a href="projet-stage.html">Plus d’informations</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section" id="contact">
+            <div class="inner">
+                <p class="kicker">Échangeons ensemble</p>
+                <h2>Contact</h2>
+                <div class="contact">
+                    <div class="infos">
+                        <div class="card info"><i class="fa-solid fa-location-dot"></i>Mennecy (Essonne)</div>
+                        <a class="card info" href="tel:+33661772466"><i class="fa-solid fa-phone"></i>06 61 77 24 66</a>
+                        <a class="card info" href="mailto:idris.bozor@gmail.com"><i class="fa-solid fa-envelope"></i>idris.bozor@gmail.com</a>
+                        <a class="card info" href="https://www.linkedin.com/in/idris-bozor/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i>linkedin.com/in/idris-bozor</a>
+                        <a class="card info" href="https://github.com/B-Idris" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>github.com/B-Idris</a>
+                    </div>
+                    <form id="contact-form" action="https://formspree.io/f/mkjbkbwg" method="POST">
+                        <label for="nom">Nom</label>
+                        <input id="nom" name="nom" type="text" required autocomplete="name">
+                        <label for="email">E-mail</label>
+                        <input id="email" name="email" type="email" required autocomplete="email">
+                        <label for="objet">Objet</label>
+                        <input id="objet" name="objet" type="text" required>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                        <button class="btn" type="submit">Envoyer</button>
+                        <p id="form-status" role="status"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a class="up" href="#accueil">↑ Retour en haut</a>
+        <p>&copy; 2026 – Idris Bozor – Portfolio réalisé en HTML / CSS / JavaScript</p>
+    </footer>
+
+    <dialog id="modal-sio" aria-labelledby="sio-titre">
+        <button class="close" aria-label="Fermer">×</button>
+        <h3 id="sio-titre">BTS SIO – Option SLAM</h3>
+        <p>Le BTS <strong>Services Informatiques aux Organisations</strong> forme des techniciens supérieurs spécialisés dans le développement d’applications (option SLAM) ou la gestion des systèmes et réseaux (option SISR).</p>
+        <p>L’option <strong>SLAM (Solutions Logicielles et Applications Métiers)</strong> est orientée vers le développement, la maintenance et l’évolution d’applications informatiques, les bases de données, les technologies web, le génie logiciel et la cybersécurité applicative.</p>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>
